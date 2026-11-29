@@ -3,13 +3,13 @@
         "Author":  "FranFkntastic",
         "Name":  "MarketMafioso",
         "InternalName":  "MarketMafioso",
-        "AssemblyVersion":  "1.7.0.0",
+        "AssemblyVersion":  "1.7.1.0",
         "TestingAssemblyVersion":  null,
-        "Description":  "FFXIV workshop logistics, market acquisition, and optional receiver-backed inventory history. Use /mmf to open settings.",
+        "Description":  "Player handoff, cross-world market buying, and Free Company workshop production. Hand items to another player through the Trade Queue, turn a shopping list into a cross-world buying run with Market Acquisition, and plan workshop projects and their materials across bags and retainers. An optional self-hosted Workshop Host adds inventory history, a browser dashboard, and work orders. Use /mmf to open MarketMafioso.",
         "ApplicableVersion":  "any",
         "RepoUrl":  "https://github.com/FranFkntastic/MarketMafioso",
         "DalamudApiLevel":  15,
-        "Punchline":  "Workshop logistics, market acquisition, and inventory history.",
+        "Punchline":  "Player handoff, cross-world market buying, and Free Company workshop production.",
         "Tags":  [
                      "inventory",
                      "retainer",
@@ -17,9 +17,10 @@
                      "viwi",
                      "utility",
                      "qol",
+                     "trade",
+                     "marketboard",
                      "export",
-                     "json",
-                     "gear"
+                     "json"
                  ],
         "CategoryTags":  [
                              "utility"
@@ -27,10 +28,10 @@
         "IsHide":  false,
         "IsTestingExclusive":  false,
         "DownloadCount":  0,
-        "DownloadLinkInstall":  "https://github.com/FranFkntastic/MarketMafioso/releases/download/v1.7.0.0/latest.zip",
-        "DownloadLinkTesting":  "https://github.com/FranFkntastic/MarketMafioso/releases/download/v1.7.0.0/latest.zip",
-        "DownloadLinkUpdate":  "https://github.com/FranFkntastic/MarketMafioso/releases/download/v1.7.0.0/latest.zip",
-        "LastUpdate":  "1795124042",
+        "DownloadLinkInstall":  "https://github.com/FranFkntastic/MarketMafioso/releases/download/v1.7.1.0/latest.zip",
+        "DownloadLinkTesting":  "https://github.com/FranFkntastic/MarketMafioso/releases/download/v1.7.1.0/latest.zip",
+        "DownloadLinkUpdate":  "https://github.com/FranFkntastic/MarketMafioso/releases/download/v1.7.1.0/latest.zip",
+        "LastUpdate":  "1795927295",
         "IconUrl":  "https://raw.githubusercontent.com/FranFkntastic/MarketMafioso/main/docs/pluginmaster/assets/icon.png"
     },
     {
